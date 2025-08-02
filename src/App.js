@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+/*import logo from './logo.svg';
 import './App.css';
 
 function App() {
@@ -23,3 +23,20 @@ function App() {
 }
 
 export default App;
+*/
+
+   //import React from 'react';
+   import './App.css';
+   import CountryFlags from './components/CountryFlags';
+
+   function App() {
+     return (
+       <div className="App">
+         <h1>Country Flags</h1>
+         <CountryFlags />
+       </div>
+     );
+   }
+
+   export default App;
+   
